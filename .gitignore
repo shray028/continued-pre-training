@@ -1,0 +1,35 @@
+# Showcase repo: ignore everything, then allow just the code, results and figures.
+# (Class material, PDFs, transcripts, HTML exports, corpora zips, screenshots,
+#  model weights, lab bundles, backups and old v1-v3 drafts all stay out.)
+*
+!*/
+
+# Final notebook (with outputs from the lab run)
+!Final_Submission/Assignment_1A_Group99_CPT_QLoRA_AWS_Troubleshooting.ipynb
+
+# Script that generates the notebook, and the lab run script
+!scripts/build_nb_v4.py
+!scripts/run_a1a_v4.sh
+
+# Results, figures, generated instruction dataset
+!figures/*.png
+!results/*.json
+!results/*.md
+!data/instruction_dataset.jsonl
+
+!.gitignore
+!/README.md
+!/requirements.txt
+
+# Never, even if re-included above
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.safetensors
+*.bin
+*.pt
+*.parquet
+*.pdf
+*.zip
+*.tar.gz
+_backup_*/
