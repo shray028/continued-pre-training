@@ -5,7 +5,7 @@
 !*/
 
 # Final notebook (with outputs from the lab run)
-!Final_Submission/Assignment_1A_Group99_CPT_QLoRA_AWS_Troubleshooting.ipynb
+!notebooks/cpt_qlora_aws_troubleshooting.ipynb
 
 # Script that generates the notebook, and the lab run script
 !scripts/build_nb_v4.py

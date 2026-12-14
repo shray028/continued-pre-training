@@ -1,6 +1,6 @@
 # Teaching a small LLM AWS: continued pretraining + QLoRA
 
-An experiment from the *LLM for GenAI* course (M.Tech AIML, BITS Pilani WILP, Assignment 1A, group project).
+A hands-on experiment in domain-adapting a small open LLM to AWS troubleshooting with continued pre-training and QLoRA.
 We take **Qwen2.5-1.5B (base)**, keep pretraining it on 14 official AWS user guides, and then teach it to answer
 support tickets with a small QLoRA adapter. Everything ran on one L40S GPU in the course lab.
 
@@ -77,7 +77,7 @@ The loss in stages 1 and 2 is the same; what changes is **the data**. That is th
 
 | Path | What it is |
 |---|---|
-| [`Final_Submission/Assignment_1A_Group99_CPT_QLoRA_AWS_Troubleshooting.ipynb`](Final_Submission/Assignment_1A_Group99_CPT_QLoRA_AWS_Troubleshooting.ipynb) | The full pipeline (extraction, cleaning, tokenisation, CPT, perplexity/forgetting eval, Q&A generation, QLoRA SFT, evaluation), with all outputs from the lab run |
+| [`notebooks/cpt_qlora_aws_troubleshooting.ipynb`](notebooks/cpt_qlora_aws_troubleshooting.ipynb) | The full pipeline (extraction, cleaning, tokenisation, CPT, perplexity/forgetting eval, Q&A generation, QLoRA SFT, evaluation), with all outputs from the lab run |
 | [`scripts/build_nb_v4.py`](scripts/build_nb_v4.py) | Generates the notebook above from Python source |
 | [`scripts/run_a1a_v4.sh`](scripts/run_a1a_v4.sh) | Lab run script: downloads the models, then executes the notebook headless with papermill |
 | [`results/domain_prompts_base_vs_cpt_vs_qlora.json`](results/domain_prompts_base_vs_cpt_vs_qlora.json) | The three AWS support prompts with base, CPT, CPT (adapter off) and CPT + QLoRA answers |
